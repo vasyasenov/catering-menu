@@ -1,0 +1,907 @@
+{
+ "sections": [
+  {
+   "id": "salads",
+   "title": "Salads/Mezze",
+   "prices": [
+    "£2.50 per person"
+   ],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Salads/Mezze",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Price",
+     "text": "£2.50 per person",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Note",
+     "text": "Served with pittas, focaccia or bagel sandwiches",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "COLESLAW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "PINK GRAPEFRUIT SALAD",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BEETROOT QUINOA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MOROCCAN ROASTED CARROT",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "ROASTED AUBERGINE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SPINACH & GREEN BEAN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "EGYPTIAN ARTICHOKE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MOROCCAN COUS COUS SALAD",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SMOKY TOMATO COUS COUS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "GREEK PASTA SALAD",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BOMBAY POTATO",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MEXICAN GRILLED CORN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FALAFEL",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "HUMMUS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "WHIPPED GOATS CHEESE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHARRED PAK CHOI",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "GREEK SALAD",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "ROASTED CAULIFLOWER",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LEBANESE RAHEB",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SWEET & SOUR CUCUMBER",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "ASIAN NOODLE SALAD",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CURRIED CHICKPEA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BATATA HARRA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FATTOUSH",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LABNEH",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "TZATZIKI",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "WHIPPED FETA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FENNEL & ORANGE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "pittas",
+   "title": "Stuffed Pittas",
+   "prices": [
+    "£7.50 per person"
+   ],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Stuffed Pittas",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Price",
+     "text": "£7.50 per person",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Note",
+     "text": "Gluten-free pittas or wraps available on request",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHERMOULA CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CAPRESE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FALAFEL & HUMMUS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SHAWARMA CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHEESE & PICKLE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LEBANESE HALLOUMI CAESAR",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LEBANESE CHICKEN CAESAR",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHERMOULA TOFU",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "AUBERGINE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "KOREAN CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "TEX MEX",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MEDITERRANEAN CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHICKEN BANH MI",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHICKEN MILANESA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "KOREAN TOFU",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LEBANESE TOFU CAESAR",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "focaccia",
+   "title": "Focaccia & Bagel Sandwiches",
+   "prices": [
+    "£7.50 per person"
+   ],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Focaccia & Bagel Sandwiches",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Price",
+     "text": "£7.50 per person",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CLASSIC CHICKEN CAESAR",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "KOREAN CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CAPRESE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHEESE & PICKLE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LEBANESE HALLOUMI CAESAR",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHICKEN MILANESE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHICKEN BANH MI",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "AUBERGINE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "grab-go",
+   "title": "Grab & Go Lunches",
+   "prices": [],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Grab & Go Lunches",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Text",
+     "text": "Make lunch easy with our individually packaged catering options. Most of our menu can be prepared as convenient single portions for occasions when platters don’t work. Perfect for meetings or busy days on the go.",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "breakfast",
+   "title": "Breakfast",
+   "prices": [
+    "£2.50 per person",
+    "£3.50 per person"
+   ],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Breakfast",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FRUIT PLATTER",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "GRANOLA, YOGURT AND FRUIT COMPOTE MINI POTS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "canapes",
+   "title": "Canapés",
+   "prices": [
+    "Vegetarian £1.75 each",
+    "Meat or fish £2.50 each"
+   ],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Canapés",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CROSTINI & CROUSTADES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Smoked salmon, cream cheese, capers, dill and lemon",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Chicken, mushroom duxelles and sage",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Smoked mackerel, pickled cucumber and mustard",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Beetroot, whipped goat’s cheese, walnut and honey",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Burnt leek, whipped ricotta and preserved lemon",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Baba ganoush, pomegranate and red mustard",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Smoky beef brisket and chipotle mayo",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Sun-dried tomato, pesto and mozzarella",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Option",
+     "text": "Lemon labneh and prawn",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FRESH VEGETABLE CRUDITÉS, BREADSTICKS AND MIDDLE EASTERN DIPS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MIXED LABNEH AND/OR FETA BALLS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MINI BOREK",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "VARIETY OF PICKLED VEGETABLES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "mains",
+   "title": "Mains",
+   "prices": [],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Mains",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "KOFTE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SMOKED BEEF BRISKET",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHARRED FENNEL",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BAKED HALLOUMI",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "ROAST CHICKEN",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BEEF CROQUETTES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BUILD YOUR OWN KEBAB",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "PULLED LAMB SHOULDER",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "24 HOUR POTATO TERRINE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "TAMARIND FISH CURRY",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BOREK",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "TURKISH BEAN STEW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "OXTAIL STEW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "HARISSA ROAST CHICKEN PIECES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LAMB STEW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SAFFRON CHICKEN & FENNEL STEW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "LAMB & VEGETABLE TAGINE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "MUJADDARAH",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "SMOKY TOMATO COUS COUS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "HARISSA ROASTED VEGETABLES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "FETA, CHICKPEA & CARROT STEW",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHICKEN & SUMAC ONION CASSEROLE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BASMATI RICE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "HARISSA RICE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  },
+  {
+   "id": "sweets",
+   "title": "Sweet Treats",
+   "prices": [],
+   "rows": [
+    {
+     "what": "Section",
+     "text": "Sweet Treats",
+     "page": true,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "PISTACHIO BAKLAVA",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "APRICOT & PISTACHIO FRANGIPANE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "CHOCOLATE HAZELNUT PRALINE TORTE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "TRAYBAKES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "BURNT BASQUE CHEESECAKE",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "ROASTED SUMAC STRAWBERRIES, MERINGUE, POMEGRANATE CREAM",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "PASTRIES",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    },
+    {
+     "what": "Dish",
+     "text": "COOKIES & MUFFINS",
+     "page": null,
+     "drop": true,
+     "pdf": true
+    }
+   ]
+  }
+ ],
+ "today": [
+  {
+   "name": "Smoked Beef Brisket",
+   "page": "Texan Style Overnight Smoked Beef Brisket",
+   "pdf": ""
+  },
+  {
+   "name": "Harissa Roast Chicken Pieces",
+   "page": "Chicken with Chillis, Paprika, Garlic & Herbs",
+   "pdf": "Homemade Harissa marinated Chicken"
+  },
+  {
+   "name": "Saffron Chicken & Fennel Stew",
+   "page": "French country-style Stew",
+   "pdf": "Slow cooked Persian Stew"
+  },
+  {
+   "name": "Lamb & Vegetable Tagine",
+   "page": "Slow cooked with a rich flavourful sauce",
+   "pdf": "Classic Moroccan dish bursting with flavour"
+  },
+  {
+   "name": "Mujaddarah",
+   "page": "Soft, tender lentils & fluffy Rice",
+   "pdf": "Soft, tender Lentils & fluffy Rice with Fried Onions"
+  },
+  {
+   "name": "Smoky Tomato Cous Cous",
+   "page": "Smoked Paprika for a delicious rich, smoky flavour boost",
+   "pdf": "Smoked Paprika gives a delicious rich, smoky flavour boost"
+  },
+  {
+   "name": "Chicken & Sumac Onion Casserole",
+   "page": "Roasted chicken with caramalized onions & Sumac",
+   "pdf": "Traditional Palestinian flavours combined"
+  }
+ ]
+}
